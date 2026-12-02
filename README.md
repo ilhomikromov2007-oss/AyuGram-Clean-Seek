@@ -23,7 +23,7 @@ The current diagnostic plugin imports `hook_utils` dynamically, reports the symb
 
 ## Install diagnostic build
 
-1. Download `ayugram_clean_seek.py` from this repository.
+1. Download `ayugram_clean_seek.plugin` from this repository.
 2. Import it into the client's plugin manager.
 3. Install and enable it.
 4. Open the plugin log and copy the lines beginning with `hook_utils exports:` and `hook_utils.`.
